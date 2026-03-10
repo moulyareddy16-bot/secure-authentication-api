@@ -1,0 +1,57 @@
+### Register User
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+    "name": "Moulya",
+    "email": "moulya@gmail.com",
+    "password": "123456",
+    "role": "admin"
+}
+
+
+
+### Login User
+POST http://localhost:5000/api/auth/login 
+Content-Type: application/json
+
+{
+    "email": "moulya@gmail.com",
+    "password": "123456"
+}
+
+
+
+### Logout User
+POST http://localhost:5000/api/auth/logout
+
+
+
+### Get Profile
+GET http://localhost:5000/api/auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWIwNzYxN2E3NWFjZDRjOTliZDJjNWYiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzMxNzIyNTMsImV4cCI6MTc3MzE3NTg1M30.yI8kopsh3ji86D4rUWU7X9AvccW9O3vd5-V05QB3JSU
+
+
+
+### Access Admin Route
+GET http://localhost:5000/api/auth/admin
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWIwNzYxN2E3NWFjZDRjOTliZDJjNWYiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzMxNzIyNTMsImV4cCI6MTc3MzE3NTg1M30.yI8kopsh3ji86D4rUWU7X9AvccW9O3vd5-V05QB3JSU
+
+
+
+### Get Profile
+GET http://localhost:5000/api/auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWIwNzYxN2E3NWFjZDRjOTliZDJjNWYiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzMxNzIyNTMsImV4cCI6MTc3MzE3NTg1M30.yI8kopsh3ji86D4rUWU7X9AvccW9O3vd5-V05QB3JSU
+
+
+
+### Update Profile
+PUT http://localhost:5000/api/auth/profile
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWIwNzYxN2E3NWFjZDRjOTliZDJjNWYiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzMxNzIyNTMsImV4cCI6MTc3MzE3NTg1M30.yI8kopsh3ji86D4rUWU7X9AvccW9O3vd5-V05QB3JSU
+
+
+{
+  "name": "Moulya Reddy",
+  "email": "moulya@gmail.com"
+}
